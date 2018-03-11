@@ -7,4 +7,6 @@ When you need to sale the clothes you never used and now your size is not the on
 * Data modeling : StarUML.io.
 * Database : MySQL Community Server (5.7.21)
 * Server : Tomcat 9 (9.0.5) Servlet/JSP container
-* Programming language : JAVA
+* Programming language : JAVA + JSP
+* Technology : Spring boot + MVC + JPA
+* Development environment : STS (Spring Tool Suite 3.9.2.RELEASE)
