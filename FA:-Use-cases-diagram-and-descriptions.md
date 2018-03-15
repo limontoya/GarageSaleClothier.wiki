@@ -1,8 +1,8 @@
-**USE CASE DIAGRAM**
+**USE CASES DIAGRAM**
 ***
 ![GarageSaleClothier Use case diagram](https://raw.githubusercontent.com/limontoya/GarageSaleClothier/master/docs/wiki/GSC_UseCaseDiagram.png)
 
-**USE CASE DESCRIPTION**
+**USE CASE DESCRIPTIONS**
 ***
 
 <table style="width:100%;border:1px solid lightgrey;" border="1">
