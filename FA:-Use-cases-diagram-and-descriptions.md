@@ -95,9 +95,7 @@
     <td style="width:80%"><b>Requirements: </b>R6;<b> Use Cases: </b>UC1</td>
   </tr>
 </table>
-
-***
-
+<br>
 <table style="width:100%;border:1px solid lightgrey;" border="1">
   <tr>
     <th colspan="2"><b>Use case 2: Product management</b></th>
@@ -145,7 +143,7 @@
     <td style="width:20%"><b>References:</b></td>
     <td style="width:80%"><b>Requirements: </b>R1, R3, R4, R9;<b> Use Cases: </b>UC2., UC2.1.</td>
   </tr>
-<tr>
+  <tr>
     <th colspan="2">&nbsp;</th>
   </tr>
   <tr>
@@ -166,6 +164,6 @@
   </tr>
   <tr>
     <td style="width:20%"><b>References:</b></td>
-    <td style="width:80%"><b>Requirements: </b>;<b> Use Cases: </b>UC</td>
+    <td style="width:80%"><b>Requirements: </b>R9;<b> Use Cases: </b>UC2.</td>
   </tr>
 </table>
