@@ -1,3 +1,7 @@
+**USE CASE DIAGRAM**
+***
+![GarageSaleClothier Use case diagram](https://raw.githubusercontent.com/limontoya/GarageSaleClothier/master/docs/wiki/GSC_UseCaseDiagram.png)
+
 **USE CASE DESCRIPTIONS**
 ***
 
@@ -94,9 +98,6 @@
     <td style="width:20%"><b>References:</b></td>
     <td style="width:80%"><b>Requirements: </b>R6;<b> Use Cases: </b>UC1</td>
   </tr>
-</table>
-<br>
-<table style="width:100%;border:1px solid lightgrey;" border="1">
   <tr>
     <th colspan="2"><b>Use case 2: Product management</b></th>
   </tr>
@@ -165,5 +166,144 @@
   <tr>
     <td style="width:20%"><b>References:</b></td>
     <td style="width:80%"><b>Requirements: </b>R9;<b> Use Cases: </b>UC2.</td>
+  </tr>
+<tr>
+    <th colspan="2">&nbsp;</th>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Name:</b></td>
+    <td style="width:80%">2.4. Update product</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Actor:</b></td>
+    <td style="width:80%">Registered User</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Mission:</b></td>
+    <td style="width:80%">Update Product data</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Description:</b></td>
+    <td style="width:80%">A Registered User is allowed to update name, price, supplier, gender, type, brand, model, size, color, Pictures, Tag info, status, price from Web and url from Web for each product.
+    </td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>References:</b></td>
+    <td style="width:80%"><b>Requirements: </b>R9;<b> Use Cases: </b>UC2.</td>
+  </tr>
+  <tr>
+    <th colspan="2"><b>Use case 3: Sale Products</b></th>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Name:</b></td>
+    <td style="width:80%">3.1. Calculate profit</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Actor:</b></td>
+    <td style="width:80%">Registered User</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Mission:</b></td>
+    <td style="width:80%">Sale a product and calculate profit</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Description:</b></td>
+    <td style="width:80%">When the Registered User as a Salesperson, sells a product to a Customer, She/He has to Show the product and Update its nameStatus from "`Available`" to "`Sold`" while the System calculates the profit of the sale.</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>References:</b></td>
+    <td style="width:80%"><b>Requirements: </b>R2, R3, R4, R5, R7, R8, R9, R16, R19;<br><b> Use Cases: </b>UC3., UC2.2., UC2.4., UC3.3., UC4.2.</td>
+  </tr>
+  <tr>
+    <th colspan="2"><b>Use case 4: Customer Management</b></th>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Name:</b></td>
+    <td style="width:80%">4.1. Add Customer</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Actor:</b></td>
+    <td style="width:80%">Registered User</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Mission:</b></td>
+    <td style="width:80%">Create a new Customer</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Description:</b></td>
+    <td style="width:80%">A Registered User is allowed to create a new Customer to sell her/his the products.</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>References:</b></td>
+    <td style="width:80%"><b>Requirements: </b>R5, R7;<b> Use Cases: </b>UC4.</td>
+  </tr>
+  <tr>
+    <th colspan="2">&nbsp;</th>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Name:</b></td>
+    <td style="width:80%">4.2. Show Customer</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Actor:</b></td>
+    <td style="width:80%">Registered User</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Mission:</b></td>
+    <td style="width:80%">Show Customer list</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Description:</b></td>
+    <td style="width:80%">A Registered User should find customers when selling products. Also the list must be available in order to find the best shopper as a Customer report.</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>References:</b></td>
+    <td style="width:80%"><b>Requirements: </b>R5, R7, R8;<b> Use Cases: </b>UC4., UC3.</td>
+  </tr>
+  <tr>
+    <th colspan="2">&nbsp;</th>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Name:</b></td>
+    <td style="width:80%">4.3. Update Customer</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Actor:</b></td>
+    <td style="width:80%">Registered User</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Mission:</b></td>
+    <td style="width:80%">Update customer data</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Description:</b></td>
+    <td style="width:80%">A Registered User can update name and phone number of an specific customer.</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>References:</b></td>
+    <td style="width:80%"><b>Requirements: </b>R7;<b> Use Cases: </b>UC4.</td>
+  </tr>
+  <tr>
+    <th colspan="2">&nbsp;</th>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Name:</b></td>
+    <td style="width:80%">4.4. Delete Customer</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Actor:</b></td>
+    <td style="width:80%">Registered User</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Mission:</b></td>
+    <td style="width:80%">Delete a customer</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>Description:</b></td>
+    <td style="width:80%">A Registered User is allowed to delete a Customer, the System will show it like a deletion, but It won't delete the record, It will just update the Customer's status to "`Deleted`" so the Customer report won't be affected.</td>
+  </tr>
+  <tr>
+    <td style="width:20%"><b>References:</b></td>
+    <td style="width:80%"><b>Requirements: </b>R5, R7;<b> Use Cases: </b>UC4., UC4.3.</td>
   </tr>
 </table>
