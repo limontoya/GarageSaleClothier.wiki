@@ -8,7 +8,7 @@ R4. Report of best-selling models.<br>
 R5. Customer report.<br>
 
 ### STORAGE
-R6. Data by User (Salesperson): idUser, nameUser, phoneUser, emailUser, passwordUser, dateCreated, dateUpdated.<br>
+R6. Data by User (Salesperson): idUser, nameUser, phoneUser, emailUser, passwordUser, keyUser, dateCreated, dateUpdated.<br>
 R7. Data by Customer: idCustomer, nameCustomer, phoneCustomer, statusCustomer, dateCreated, dateUpdated.<br>
 R8. Data by Sale: idSale, dateSale, priceSale, dateCreated, dateUpdated.<br>
 R9. Data by Product: idProduct, nameProduct, priceProduct, supplierProduct, dateCreated, dateUpdated.<br>
