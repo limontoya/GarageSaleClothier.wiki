@@ -5,7 +5,7 @@
 **USE CASE DESCRIPTIONS**
 ***
 
-<table style="width:100%;border:1px solid lightgrey;" border="1">
+<table style="width:80%;border:1px solid lightgrey;" border="1">
   <tr>
     <th colspan="2"><b>Use case 1: User management</b></th>
   </tr>
