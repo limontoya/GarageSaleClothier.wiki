@@ -9,7 +9,7 @@ R5. Customer report.<br>
 
 ### STORAGE
 R6. Data by User (Salesperson): idUser, nameUser, phoneUser, emailUser, passwordUser, dateCreated, dateUpdated.<br>
-R7. Data by Customer: idCustomer, nameCustomer, phoneCustomer, dateCreated, dateUpdated.<br>
+R7. Data by Customer: idCustomer, nameCustomer, phoneCustomer, statusCustomer, dateCreated, dateUpdated.<br>
 R8. Data by Sale: idSale, dateSale, priceSale, dateCreated, dateUpdated.<br>
 R9. Data by Product: idProduct, nameProduct, priceProduct, supplierProduct, dateCreated, dateUpdated.<br>
 R10. Data by Gender: idGender, nameGender, dateCreated, dateUpdated.<br>
