@@ -5,7 +5,7 @@
 **USE CASE DESCRIPTIONS**
 ***
 
-<table style="width:80%;border:1px solid lightgrey;" border="1">
+<table style="width:100%;border:1px solid lightgrey;" border="1">
   <tr>
     <th colspan="2"><b>Use case 1: User management</b></th>
   </tr>
@@ -119,7 +119,7 @@
   </tr>
   <tr>
     <td style="width:20%"><b>References:</b></td>
-    <td style="width:80%"><b>Requirements: </b>R9, R10, R11, R12, R13, R14, R15, R16, R17, R18;<br><b>Use Cases: </b>UC2,UC2.1.,UC2.2.,UC2.3.,UC2.4.,UC2.1.1.,UC2.1.2.,UC2.1.3.,UC2.1.4.,UC2.1.5.,UC2.1.6.,UC2.1.7.</td>
+    <td style="width:80%"><b>Requirements: </b>R9, R10, R11, R12, R13, R14, R15, R16, R17, R18;<b>Use Cases: </b>UC2, UC2.1., UC2.2., UC2.3., UC2.4., UC2.1.1., UC2.1.2., UC2.1.3., UC2.1.4., UC2.1.5., UC2.1.6., UC2.1.7.</td>
   </tr>
   <tr>
     <th colspan="2">&nbsp;</th>
