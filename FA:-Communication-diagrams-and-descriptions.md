@@ -26,7 +26,7 @@
   </tr>
   <tr>
     <td style="width:50%"></td>
-    <td style="width:50%">7. Creates a new User and return msg "Please, review your email to confirm sign up". Show "Sign In" page.</td>
+    <td style="width:50%">7. Creates a new User, add an ID and the date of creation and return msg "Please, review your email to confirm sign up". Show "Sign In" page.</td>
   </tr>
   <tr>
     <td style="width:50%"></td>
@@ -55,11 +55,11 @@
   </tr>
   <tr>
     <td style="width:50%">6.1.3. Writes email on "Email field" and click on "Remember me" button </td>
-    <td style="width:50%">6.1.4. Validates email and updates "Access Key". Send an email with new Access key. Show msg "Please review email to update Password". Show UI "Reset password"</td>
+    <td style="width:50%">6.1.4. Validates email, updates "Access Key" and the date of update. Send an email with new Access key. Show msg "Please review email to update Password". Show UI "Reset password"</td>
   </tr>
   <tr>
     <td style="width:50%">6.1.5. Fill required fields `New password`, `Confirm new password`, `Access key` on UI "Reset password". Click "OK" Button</td>
-    <td style="width:50%">6.1.6. Update User's new password. Show UI "Home" page</td>
+    <td style="width:50%">6.1.6. Update User's new password and the date of update. Show UI "Home" page</td>
   </tr>
   <tr>
     <td colspan="2"><b>Exception 4</b></td>
@@ -141,7 +141,7 @@
   </tr>
   <tr>
     <td style="width:50%">6. Click on "OK" button on Confirm msg</td>
-    <td style="width:50%">7. Delete User's data including: Catalog, Sales. When finish, show msg "User has drop out Garage sale clothier" and and show UI "Home" page</td>
+    <td style="width:50%">7. Delete User's data including: Catalog, Sales. When finish, show msg "User has drop out Garage sale clothier" and show UI "Home" page</td>
   </tr>
   <tr>
     <td colspan="2"><b>Exception 6</b></td>
@@ -177,7 +177,7 @@
   </tr>
   <tr>
     <td style="width:50%">6. Edit fields `Name`, `Phone` and click "Save" button</td>
-    <td style="width:50%">7. Update fields `Name`, `Phone`. Show msg "Changes saved". Show UI "Profile" page</td>
+    <td style="width:50%">7. Update fields `Name`, `Phone` and the date of update. Show msg "Changes saved". Show UI "Profile" page</td>
   </tr>
   <tr>
     <td colspan="2"><b>Exception 7</b></td>
@@ -186,4 +186,128 @@
     <td style="width:50%">6.1. Click on "Save" button and didn't make any changes.</td>
     <td style="width:50%">7.1. Show msg "No changes were made". Show UI "Profile"</td>
   </tr>
+  <tr>
+    <th colspan="2"><b>Use case 2: Product management</b></th>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Name: </b>UC 2.1. Add Product</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Actor: </b>Registered User</td>
+  </tr>
+  <tr align="center">
+    <td style="width:50%"><b>USER</b></td>
+    <td style="width:50%"><b>SYSTEM</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">&nbsp;</td>
+    <td style="width:50%">1. User is signed in and has landed on UI "Welcome" page.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">2. Click on "New product" button</td>
+    <td style="width:50%">3. Get request and Show UI "Add Product" page. </td>
+  </tr>
+  <tr>
+    <td style="width:50%">4. Fill form with required fields: `Name`, `Price`, `Supplier` and the required Dropdown menus: `Brand`, `Gender` and `Size`. The not required fields are: `Color`, `Type`, `Tag price`, `Web price` and is allowed to upload maximum three (3) pictures.</td>
+    <td style="width:50%">5. If Tag price is empty, provide `Web price`, `Web link`. <br>6. Validate on UI required fields.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">7. Click on "Add product" button on UI "Add Product" page</td>
+    <td style="width:50%">8. Creates a new Product, add an ID, updates product `Status` to "Available", add the date of creation and return msg "Product added to `User.name`'s Garage Sale". Update Product list. Show "Add product" page.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Exception 1</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">3.1. Left one or more required fields on blank or invalid data</td>
+    <td style="width:50%">4.1. Show error messages for each invalid field</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Exception 8</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">4.1. If Dropdown menu `Brand` is empty, Click on "New brand" button.</td>
+    <td style="width:50%">5.1. Get request and prompt UI Form "New Brand" page</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.1. Fill the required fields `Name` and `Model` and click on "Add brand" button.</td>
+    <td style="width:50%">6.2. Catch Exception 1, if Form is filled up then Create new Brand, add an ID and the date of creation.<br>6.3. Update Brand's List.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.4. Close UI "New Brand". Click on `Brand` dropdown Menu and select a Brand</td>
+    <td style="width:50%">&nbsp;</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Exception 9</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">4.1. If Dropdown menu `Gender` is empty, Click on "New gender" button.</td>
+    <td style="width:50%">5.1. Get request and prompt UI Form "New Gender" page</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.1. Fill the required field `Name` and click on "Add gender" button.</td>
+    <td style="width:50%">6.2. Catch Exception 1, if Form is filled up then Create new Gender, add an ID and the date of creation.<br>6.3. Update Gender's List.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.4. Close UI "New Gender". Click on `Gender` dropdown Menu and select a Gender</td>
+    <td style="width:50%">&nbsp;</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Exception 10</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">4.1. If Dropdown menu `Size` is empty, Click on "New size" button.</td>
+    <td style="width:50%">5.1. Get request and prompt UI Form "New Size" page</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.1. Fill the required fields `Name` and click on "Add size" button.</td>
+    <td style="width:50%">6.2. Catch Exception 1, if Form is filled up then Create new Size, add an ID and the date of creation.<br>6.3. Update Size's List.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.4. Close UI "New Size". Click on `Size` dropdown Menu and select a Size</td>
+    <td style="width:50%">&nbsp;</td>
+  </tr><tr>
+    <td colspan="2"><b>Exception 11</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">4.1. If Dropdown menu `Color` is empty, Click on "New color" button.</td>
+    <td style="width:50%">5.1. Get request and prompt UI Form "New Color" page</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.1. Fill the required fields `Name` and click on "Add color" button.</td>
+    <td style="width:50%">6.2. Catch Exception 1, if Form is filled up then Create new Color, add an ID and the date of creation.<br>6.3. Update Color's List.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.4. Close UI "New Color". Click on `Color` dropdown Menu and select a color</td>
+    <td style="width:50%">&nbsp;</td>
+  </tr><tr>
+    <td colspan="2"><b>Exception 11</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">4.1. If Dropdown menu `Type` is empty, Click on "New type" button.</td>
+    <td style="width:50%">5.1. Get request and prompt UI Form "New Type" page</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.1. Fill the required fields `Name` and click on "Add type" button.</td>
+    <td style="width:50%">6.2. Catch Exception 1, if Form is filled up then Create new Type, add an ID and the date of creation.<br>6.3. Update Type's List.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.4. Close UI "New Type". Click on `Type` dropdown Menu and select a type</td>
+    <td style="width:50%">&nbsp;</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Exception 12</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">5.1. With an empty "Tag price", you are allowed to fill the new fields: `Web price` and `Web link`, they are not required to submit the new Product.</td>
+    <td style="width:50%">6.1. Saves data.</td>
+  </tr>
+
+add an ID and the date of creation and the date of update
+
+  <tr>
+    <td style="width:50%"></td>
+    <td style="width:50%"></td>
+  </tr>
+
 </table>
