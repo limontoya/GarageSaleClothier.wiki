@@ -99,8 +99,9 @@
   </tr>
   <tr>
     <td style="width:50%">8. Click on "Profile" on UI "Welcome" page</td>
-    <td style="width:50%">9. Show UI "Profile" with User data `name`, `phone` and `email```</td>
-  </tr><tr>
+    <td style="width:50%">9. Show UI "Profile" with User data `name`, `phone` and `email`</td>
+  </tr>
+<tr>
     <td colspan="2"><b>Exception 1</b></td>
   </tr>
   <tr>
@@ -488,10 +489,99 @@
     <td style="width:50%">7. Catch Exception (1). Create a new Customer, add an ID, Status "Available" and the date of creation. Return msg "Customer [Customer.name] has been created.". Show "Customer" page.</td>
   </tr>
   <tr>
-    <td colspan="2"><b>Exception 1</b></td>
+    <td colspan="2"><b>Exception 19</b></td>
   </tr>
   <tr>
-    <td style="width:50%">3.1. Left one or more required fields on blank or invalid data</td>
-    <td style="width:50%">4.1. Show error messages for each invalid field</td>
+    <td style="width:50%"></td>
+    <td style="width:50%">6.1. Show error message "Phone [Customer.phone] is being used by Customer [Customer.name] It cannot belong to another person. Please try to give a new phone number."</td>
+  </tr>
+  <tr>
+    <th colspan="2">-</th>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Name: </b>UC 4.2. Show Customer</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Actor: </b>Registered User</td>
+  </tr>
+  <tr align="center">
+    <td style="width:50%"><b>USER</b></td>
+    <td style="width:50%"><b>SYSTEM</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">1. Click on "Customers" button on UI "Welcome" page</td>
+    <td style="width:50%">2. Find all Customers show UI "Customer list" as a table order by 'name' and 'phone'.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">3. Double click on a Customer row.</td>
+    <td style="width:50%">9. Show UI "Customer profile" with Customer data `name` and `phone`.</td>
+  </tr>
+  <tr>
+    <th colspan="2">-</th>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Name: </b>UC 4.3. Update Customer</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Actor: </b>Registered User</td>
+  </tr>
+  <tr align="center">
+    <td style="width:50%"><b>USER</b></td>
+    <td style="width:50%"><b>SYSTEM</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">1. Click on "Customers" button on UI "Welcome" page</td>
+    <td style="width:50%">2. Find all Customers show UI "Customer list" as a table order by 'name' and 'phone'.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">3. Click on "Edit" button of a selected row.</td>
+    <td style="width:50%">4. Fill the Customer's form with 'name' and 'phone'.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">5. Click on "Save" button.</td>
+    <td style="width:50%">4. Update the Customer ID with new data on fields: 'name' and 'phone'.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Exception 20</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">5.1. Click on "Cancel" on Confirm msg</td>
+    <td style="width:50%">6.1. Show UI "Customers" and show msg "No changes were made."</td>
+  </tr>
+  <tr>
+    <th colspan="2">-</th>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Name: </b>UC 4.4. Delete Customer</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Actor: </b>Registered User</td>
+  </tr>
+  <tr align="center">
+    <td style="width:50%"><b>USER</b></td>
+    <td style="width:50%"><b>SYSTEM</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">1. Click on "Customers" button on UI "Welcome" page</td>
+    <td style="width:50%">2. Find all Customers show UI "Customer list" as a table order by 'name' and 'phone'.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">3. Click on "Delete" button.</td>
+    <td style="width:50%">4. Show a column next to ID, with checkboxes. Show msg "If box is checked, that customer is going to be deleted."</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6. Click on one or more customer checkbox(es)</td>
+    <td style="width:50%">7. Show a confirm msg "Are you sure? This cannot be undone."</td>
+  </tr>
+  <tr>
+    <td style="width:50%">8. Click on "OK" button on Confirm msg</td>
+    <td style="width:50%">9. Update Customer data by ID, change Status from "Available" to "Deleted". When finish, show msg "`User.name` has deleted [quantity] customer(s) from Garage sale clothier." and show UI "Customers" page</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Exception 21</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.1. Click on "Cancel" on Confirm msg</td>
+    <td style="width:50%">7.1. Show UI "Customers" and hide the column next to ID, with checkboxes.</td>
   </tr>
 </table>
