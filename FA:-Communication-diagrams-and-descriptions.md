@@ -414,4 +414,84 @@
     <td style="width:50%">6.1. Click on "Cancel" button</td>
     <td style="width:50%">7.1. Show msg "No changes were made."</td>
   </tr>
+  <tr>
+    <th colspan="2"><b>Use case 3: Sale</b></th>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Name: </b>UC 3.1. Calculate profit</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Actor: </b>Registered User</td>
+  </tr>
+  <tr align="center">
+    <td style="width:50%"><b>USER</b></td>
+    <td style="width:50%"><b>SYSTEM</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">&nbsp;</td>
+    <td style="width:50%">1. User is signed in and has landed on UI "Welcome" page.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">2. Click on UI "Catalog". Select the product to be sale. Click on the "See product" icon.</td>
+    <td style="width:50%">3. Show Product, pictures on the top, bottom: name, brand, color, price. "See more" link. "Sale" button</td>
+  </tr>
+  <tr>
+    <td style="width:50%">4. Click on "Sale" button.</td>
+    <td style="width:50%">5. Prompt UI "Garage Sale" with the product selected information.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6. Select the Customer who's buying the product.<br>7. Enter the Sales price.<br>8. Click on "OK" button.</td>
+    <td style="width:50%">9. Catch Exception(1). Update product status from "`Available`" to "`Sold`" while the System calculates the profit of the sale. Create new Sale, add an ID, date of Sale [dd.mm.yyyy], Sales price, Sales Profit, Customer ID, Product ID, date of Creation and date of Update.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Exception 17</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">7.1. Left one or more required fields on blank or invalid data</td>
+    <td style="width:50%">8.1. Show error messages for each invalid field</td>
+  </tr>
+
+  <tr>
+    <td colspan="2"><b>Exception 18</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">8.1. Click in "Cancel" button</td>
+    <td style="width:50%">9.1. Show message "No changes were made."</td>
+  </tr>
+<tr>
+    <th colspan="2"><b>Use case 4: Customer management</b></th>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Name: </b>UC 4.1. Create Customer</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Actor: </b>Registered User</td>
+  </tr>
+  <tr align="center">
+    <td style="width:50%"><b>USER</b></td>
+    <td style="width:50%"><b>SYSTEM</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">1. Click on "Create Customer" button on UI "Welcome" page</td>
+    <td style="width:50%">2. Get request and Show UI "New Customer"</td>
+  </tr>
+  <tr>
+    <td style="width:50%">3. Fill the fields `name` and `phone`.</td>
+    <td style="width:50%">4. Validate on UI required fields</td>
+  </tr>
+  <tr>
+    <td style="width:50%">5. Click on "Add customer" button on UI "New Customer" page</td>
+    <td style="width:50%">6. Do (4.) and validate unique phone</td>
+  </tr>
+  <tr>
+    <td style="width:50%"></td>
+    <td style="width:50%">7. Catch Exception (1). Create a new Customer, add an ID, Status "Available" and the date of creation. Return msg "Customer [Customer.name] has been created.". Show "Customer" page.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Exception 1</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">3.1. Left one or more required fields on blank or invalid data</td>
+    <td style="width:50%">4.1. Show error messages for each invalid field</td>
+  </tr>
 </table>
