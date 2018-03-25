@@ -213,7 +213,7 @@
   </tr>
   <tr>
     <td style="width:50%">7. Click on "Add product" button on UI "Add Product" page</td>
-    <td style="width:50%">8. Creates a new Product, add an ID, updates product `Status` to "Available", add the date of creation and return msg "Product added to `User.name`'s Garage Sale". Update Product list. Show "Add product" page.</td>
+    <td style="width:50%">8. Creates a new Product, add an ID, updates product `Status` to "Available", add the date of creation and return msg "Product added to `User.name`'s Garage Sale". Update Product list. Show "Add product" page. <i>Status options are: "Available", "Sold" and "Gift".</i></td>
   </tr>
   <tr>
     <td colspan="2"><b>Exception 1</b></td>
@@ -281,7 +281,7 @@
     <td style="width:50%">6.4. Close UI "New Color". Click on `Color` dropdown Menu and select a color</td>
     <td style="width:50%">&nbsp;</td>
   </tr><tr>
-    <td colspan="2"><b>Exception 11</b></td>
+    <td colspan="2"><b>Exception 12</b></td>
   </tr>
   <tr>
     <td style="width:50%">4.1. If Dropdown menu `Type` is empty, Click on "New type" button.</td>
@@ -296,18 +296,122 @@
     <td style="width:50%">&nbsp;</td>
   </tr>
   <tr>
-    <td colspan="2"><b>Exception 12</b></td>
+    <td colspan="2"><b>Exception 13</b></td>
   </tr>
   <tr>
     <td style="width:50%">5.1. With an empty "Tag price", you are allowed to fill the new fields: `Web price` and `Web link`, they are not required to submit the new Product.</td>
     <td style="width:50%">6.1. Saves data.</td>
   </tr>
-
-add an ID and the date of creation and the date of update
-
+  <tr>
+    <th colspan="2">-</th>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Name: </b>UC 2.2. Show Product</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Actor: </b>Registered User</td>
+  </tr>
+  <tr align="center">
+    <td style="width:50%"><b>USER</b></td>
+    <td style="width:50%"><b>SYSTEM</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">&nbsp;</td>
+    <td style="width:50%">1. User is signed in and has landed on UI "Welcome" page.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">2. Click on "Catalog" button</td>
+    <td style="width:50%">3. Get request and Show UI "Show Product" page. </td>
+  </tr>
   <tr>
     <td style="width:50%"></td>
-    <td style="width:50%"></td>
+    <td style="width:50%">4. Find all Products sorted by date created on descending order as a table. The products list has a second sort by Status "Available", "Sold" and "Gift". User is allowed to sort by any field and search by ID, name, brand, color and size.</td>
   </tr>
-
+  <tr>
+    <td style="width:50%">5. Click on "PDF"</td>
+    <td style="width:50%">6. Find all products and print them on a PDF file. Show msg "Download is in process. Please wait, PDF file is going to download automatically to your device."</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Exception 14</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">No data is available.</td>
+    <td style="width:50%">4.1. Show msg "Your catalog is empty. Please add a product.</td>
+  </tr>
+  <tr>
+    <th colspan="2">-</th>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Name: </b>UC 2.3. Delete Product</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Actor: </b>Registered User</td>
+  </tr>
+  <tr align="center">
+    <td style="width:50%"><b>USER</b></td>
+    <td style="width:50%"><b>SYSTEM</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%"></td>
+    <td style="width:50%">1. User is signed in, is on UI "Welcome" page</td>
+  </tr>
+  <tr>
+    <td style="width:50%">2. Click on "Catalog" button on UI "Welcome" page</td>
+    <td style="width:50%">3. Get request and Show UI "Catalog"</td>
+  </tr>
+  <tr>
+    <td style="width:50%">4. Click on "Drop products" on "Catalog" page</td>
+    <td style="width:50%">5. Show a column next to ID, with checkboxes. Show msg "If box is checked, that product is going to be deleted."</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6. Click on one or more products checkbox(es)</td>
+    <td style="width:50%">7. Show a confirm msg "Are you sure? This cannot be undone."</td>
+  </tr>
+  <tr>
+    <td style="width:50%">8. Click on "OK" button on Confirm msg</td>
+    <td style="width:50%">9. Delete Product data by ID. When finish, show msg "`User.name` has deleted [quantity] product(s) from Garage sale clothier." and show UI "Catalog" page</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Exception 15</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.1. Click on "Cancel" on Confirm msg</td>
+    <td style="width:50%">7.1. Show UI "Catalog" and hide the column next to ID, with checkboxes.</td>
+  </tr>
+  <tr>
+    <th colspan="2">-</th>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Name: </b>UC 2.4. Update Product</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Actor: </b>Registered User</td>
+  </tr>
+  <tr align="center">
+    <td style="width:50%"><b>USER</b></td>
+    <td style="width:50%"><b>SYSTEM</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">&nbsp;</td>
+    <td style="width:50%">1. User is signed in and has landed on UI "Welcome" page.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">2. Click on "Update product" button</td>
+    <td style="width:50%">3. Get request and Show UI "Catalog" page. Show the Products list.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">4. Double click on the Product to update. Fill form with required fields: `Name`, `Price`, `Supplier` and the required Dropdown menus: `Brand`, `Gender` and `Size`. The not required fields are: `Status`, `Color`, `Type`, `Tag price`, `Web price` and is allowed to upload maximum three (3) pictures.</td>
+    <td style="width:50%">5. If Tag price is empty, provide `Web price`, `Web link`. Validate on UI required fields.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">6. Click on "Update product" button on UI "Catalog" page</td>
+    <td style="width:50%">7. Updates a Product by ID, the date of update and return msg "Product updated to `User.name`'s Garage Sale". Update Product list. Show "Catalog" page.</td>
+  </tr>
+  <tr>
+    <td colspan="2"><b>Exception 16</b></td>
+  </tr>
+  <tr>
+    <td style="width:50%">6.1. Click on "Cancel" button</td>
+    <td style="width:50%">7.1. Show msg "No changes were made."</td>
+  </tr>
 </table>
