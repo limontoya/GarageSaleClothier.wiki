@@ -50,23 +50,39 @@
     <td colspan="2"><b>Exception 3</b></td>
   </tr>
   <tr>
-    <td style="width:50%">6.1.1. Click on "Forgot password" link</td>
-    <td style="width:50%">6.1.2. Show UI "Forgot Password"</td>
+    <td style="width:50%">14. Click on "Forgot password" link on UI "SignUp" page.</td>
+    <td style="width:50%">15. Show UI "Forgot Password"</td>
   </tr>
   <tr>
-    <td style="width:50%">6.1.3. Writes email on "Email field" and click on "Remember me" button </td>
-    <td style="width:50%">6.1.4. Validates email, updates "Access Key" and the date of update. Send an email with new Access key. Show msg "Please review email to update Password". Show UI "Reset password"</td>
+    <td style="width:50%">16. Writes email on "Email field" and click on "Remember me" button on UI "Forgot password" page.</td>
+    <td style="width:50%">16.1 Validates UI Fields. <br>17. Validates Users email existence.<br>18. Make Users email persistent. <br>19. Update User's "Access Key" and the date of update.<br>20. Return User persisted to Send email.</td>
   </tr>
   <tr>
-    <td style="width:50%">6.1.5. Fill required fields `New password`, `Confirm new password`, `Access key` on UI "Reset password". Click "OK" Button</td>
-    <td style="width:50%">6.1.6. Update User's new password and the date of update. Show UI "Home" page</td>
+    <td style="width:50%"></td>
+    <td style="width:50%">21. Prepare email of User updated.<br>22. Send email with information msg "Please review email to update Password" and a new Access Key.</td>
+  </tr>
+<tr>
+    <td style="width:50%"></td>
+    <td style="width:50%">23. Return success message of user updated to Persistence.<br>24. Return success message of User updated to Control.<br>25. Call UI "Reset Password" and show success message of User updated.</td>
+  </tr>
+  <tr>
+    <td style="width:50%">26. Fill required fields `New password`, `Confirm new password`, `Access key` on UI "Reset password". Click "OK" Button</td>
+    <td style="width:50%">27. Update User's password.<br>28. Persist Users new password and validate Access key given.<br>29. Update User's new password and the date of update.</td>
+  </tr>
+  <tr>
+    <td style="width:50%"></td>
+    <td style="width:50%">30. Return User persisted to Send email.<br>31. Prepare email of User updated.<br>32. Send email with information msg "Your password has been successfully updated!".</td>
+  </tr>
+  <tr>
+    <td style="width:50%"></td>
+    <td style="width:50%">33. Return success message of user updated to Persistence.<br>34. Return success message of User updated to Control.<br>35. Call UI "Sign In" and show success message of User updated.<br>36. Display UI "Sign In" page.</td>
   </tr>
   <tr>
     <td colspan="2"><b>Exception 4</b></td>
   </tr>
   <tr>
-    <td style="width:50%">6.1.5.1. Validates Exception 1. Access key is in blank or incorrect.</td>
-    <td style="width:50%">6.1.5.2. Show error msgs from Exc1. Show msg "Please, enter the Access key sent to your email. If problem persists, please generate a new Access Key."</td>
+    <td style="width:50%">26.1. Validates Exception 1. Access key is in blank or incorrect.</td>
+    <td style="width:50%">26.2. Show error msgs from Exc1. Show msg "Please, enter the Access key sent to your email. If problem persists, please generate a new Access Key."</td>
   </tr>
   <tr>
     <th colspan="2">-</th>
