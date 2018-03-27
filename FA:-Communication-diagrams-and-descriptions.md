@@ -17,20 +17,20 @@
     <td style="width:50%">2. Get request and Show UI "Sign Up"</td>
   </tr>
   <tr>
-    <td style="width:50%">3. Fill the fields `name`, `phone`, `email` and `password`</td>
-    <td style="width:50%">4. Validate on UI required fields</td>
+    <td style="width:50%">3. Fill the fields `name`, `phone`, `email` and `password` then Click on "Sign Up!" button on UI "Sign Up" page.</td>
+    <td style="width:50%">4. Validate on UI required fields and validate unique email</td>
   </tr>
   <tr>
-    <td style="width:50%">5. Click on "Sign Up!" button on UI "Sign Up" page</td>
-    <td style="width:50%">6. Do (4.) and validate unique email</td>
-  </tr>
-  <tr>
-    <td style="width:50%"></td>
-    <td style="width:50%">7. Creates a new User, add an ID and the date of creation and return msg "Please, review your email to confirm sign up". Show "Sign In" page.</td>
+    <td style="width:50%">&nbsp;</td>
+    <td style="width:50%">5. Persist data in order to Create an User.<br>6. Insert User, add an ID, fields and the date of creation.<br>7. Return User created and persist It.<br>8. Return User persisted to Send email.</td>
   </tr>
   <tr>
     <td style="width:50%"></td>
-    <td style="width:50%">8. Send email with confirmation msg and Access Key</td>
+    <td style="width:50%">9. Prepare email of User created and Send email with confirmation msg and Access Key.</td>
+  </tr>
+  <tr>
+    <td style="width:50%"></td>
+    <td style="width:50%">10. Return success message of user Created to Persistence. <br>11. Return success message of User created to Control. <br>12. Call UI "Sign In" and show success message of User created.<br>13. Show UI "Sign In".</td>
   </tr>
   <tr>
     <td colspan="2"><b>Exception 1</b></td>
