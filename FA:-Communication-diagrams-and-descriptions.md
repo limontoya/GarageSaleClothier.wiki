@@ -37,14 +37,14 @@
   </tr>
   <tr>
     <td style="width:50%">3.1. Left one or more required fields on blank or invalid data</td>
-    <td style="width:50%">4.1. Show error messages for each invalid field</td>
+    <td style="width:50%">3.2. Show error messages for each invalid field</td>
   </tr>
   <tr>
     <td colspan="2"><b>Exception 2</b></td>
   </tr>
   <tr>
     <td style="width:50%">5.1. The email sent is already signed up</td>
-    <td style="width:50%">6.1. Show error message and provide "Forgot password" link. Keeps on "Sign Up" page.</td>
+    <td style="width:50%">5.2. Show error message and provide "Forgot password" link. Keeps on "Sign Up" page.</td>
   </tr>
   <tr>
     <td colspan="2"><b>Exception 3</b></td>
